@@ -1,4 +1,5 @@
-# Member 1 — Turing Machine Core Logic, State Management & Transitions
+#
+**Author:** Ridhi Garg (S24CSEU0934)— Turing Machine Core Logic, State Management & Transitions
 
 File: `TMsim/machine.py` · Tests: `tests/test_machine.py`
 
